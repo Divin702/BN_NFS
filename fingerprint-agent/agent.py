@@ -39,6 +39,8 @@ import requests
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
+import utils.transport
+import utils.session
 # ── Where the SDK DLLs live ──────────────────────────────────────────────────
 # The agent needs a folder that contains BOTH dpfpdd.dll and dpfj.dll (and, for
 # the OEM build, its dependency nex_sdk.dll). Set DP_SDK_DIR to override, else we
